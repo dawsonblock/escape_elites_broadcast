@@ -1,0 +1,20 @@
+{
+  "startLevelId": "tutorial_00",
+  "levels": [
+    {
+      "id": "tutorial_00",
+      "name": "Tutorial 00 \u2014 Safehouse Exit",
+      "url": "/levels/tutorial.tiled.json"
+    },
+    {
+      "id": "district_01",
+      "name": "District 01 \u2014 Data Vault",
+      "url": "/levels/level1.tiled.json"
+    },
+    {
+      "id": "district_02",
+      "name": "District 02 \u2014 Signal Annex",
+      "url": "/levels/level2.tiled.json"
+    }
+  ]
+}

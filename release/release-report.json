@@ -1,0 +1,59 @@
+{
+  "generatedAt": "2026-06-07T21:40:03.104Z",
+  "package": {
+    "name": "escape-elites-broadcast-web-v13",
+    "version": "1.0.0-rc.4"
+  },
+  "levels": [
+    {
+      "id": "tutorial_00",
+      "name": "Tutorial 00 — Safehouse Exit",
+      "evidence": 2,
+      "terminals": 2,
+      "drones": 1,
+      "doors": 2
+    },
+    {
+      "id": "district_01",
+      "name": "District 01 — Data Vault",
+      "evidence": 4,
+      "terminals": 2,
+      "drones": 4,
+      "doors": 2
+    },
+    {
+      "id": "district_02",
+      "name": "District 02 — Signal Annex",
+      "evidence": 4,
+      "terminals": 2,
+      "drones": 4,
+      "doors": 2
+    }
+  ],
+  "totals": {
+    "levels": 3,
+    "evidence": 10,
+    "terminals": 6,
+    "drones": 9,
+    "doors": 6
+  },
+  "scripts": [
+    "audit:complexity",
+    "audit:docs",
+    "audit:project",
+    "build",
+    "check",
+    "dev",
+    "preflight",
+    "preview",
+    "release:report",
+    "release:zip",
+    "test",
+    "test:ui",
+    "test:unit",
+    "validate:imports",
+    "validate:levels",
+    "validate:storage",
+    "write:build-info"
+  ]
+}

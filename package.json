@@ -1,0 +1,32 @@
+{
+  "name": "escape-elites-broadcast-web-v13",
+  "version": "1.0.0-rc.4",
+  "private": true,
+  "type": "module",
+  "description": "Vite + TypeScript release-candidate with gameplay constants, tutorial system extraction, release report generation, stronger audits, and demo hardening.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "check": "tsc --noEmit",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "validate:levels": "node scripts/validate-levels.mjs",
+    "release:zip": "node scripts/package-release.mjs",
+    "preflight": "npm run write:build-info && npm run validate:imports && npm run validate:levels && npm run validate:storage && npm run test:unit && npm run audit:project && npm run audit:complexity && npm run audit:docs && npm run release:report && npm run check && npm run build",
+    "test:unit": "node scripts/run-unit-tests.mjs",
+    "validate:imports": "node scripts/validate-imports.mjs",
+    "write:build-info": "node scripts/write-build-info.mjs",
+    "audit:project": "node scripts/audit-project.mjs",
+    "validate:storage": "node scripts/validate-storage.mjs",
+    "audit:complexity": "node scripts/audit-complexity.mjs",
+    "release:report": "node scripts/generate-release-report.mjs",
+    "audit:docs": "node scripts/audit-docs.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@playwright/test": "^1.54.0",
+    "typescript": "^5.8.0",
+    "vite": "^7.0.0"
+  }
+}

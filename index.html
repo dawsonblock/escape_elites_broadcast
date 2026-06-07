@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Escape the Elites: The Broadcast — v13 Release Candidate</title>
+</head>
+<body>
+  <main id="shell">
+    <section id="gamePanel">
+      <canvas id="game" width="960" height="540" aria-label="Escape the Elites game canvas"></canvas>
+
+      <div id="screenModal" class="hidden" role="dialog" aria-modal="true">
+        <div id="screenCard">
+          <h2 id="screenTitle">Menu</h2>
+          <div id="screenBody"></div>
+          <div id="screenOptions"></div>
+          <button id="screenClose">Close</button>
+        </div>
+      </div>
+
+      <div id="hackModal" class="hidden" role="dialog" aria-modal="true">
+        <div id="hackCard">
+          <h2 id="hackTitle">Terminal Breach</h2>
+          <p id="hackBody"></p>
+          <div class="hackTop">
+            <span id="hackRoute">Generated Route</span>
+            <span id="hackTimer">00.0</span>
+          </div>
+          <div id="hackGrid"></div>
+          <div class="hackBottom">
+            <span id="hackStatus">Route 0 / 6</span>
+            <span id="hackPenalty">Penalty 0</span>
+          </div>
+          <p id="hackHint">Rotate required nodes. Decoys add suspicion.</p>
+          <button id="hackClose">Abort</button>
+        </div>
+      </div>
+
+      <div id="touchControls" aria-label="Touch controls">
+        <div id="dpad">
+          <button data-key="ArrowUp" class="touchBtn up">▲</button>
+          <button data-key="ArrowLeft" class="touchBtn left">◀</button>
+          <button data-key="ArrowDown" class="touchBtn down">▼</button>
+          <button data-key="ArrowRight" class="touchBtn right">▶</button>
+        </div>
+        <div id="actions">
+          <button data-key="e" class="actionBtn">USE</button>
+          <button data-key="Shift" class="actionBtn">SNEAK</button>
+        </div>
+      </div>
+    </section>
+
+    <aside id="hud">
+      <h1>Escape the Elites:<br><span>The Broadcast</span></h1>
+      <p class="tagline">Release candidate v13</p>
+
+      <div class="stat"><label>Level</label><div><span id="levelName">—</span></div></div>
+      <div class="stat"><label>Evidence</label><div><span id="evidence">0</span> / <span id="evidenceTotal">4</span></div></div>
+      <div class="stat"><label>Access Keys</label><div><span id="keys">0</span> / 2</div></div>
+      <div class="stat"><label>Signal</label><div><span id="signal">0</span>%</div></div>
+
+      <div class="barLabel">Suspicion</div>
+      <div class="bar"><div id="suspicionBar"></div></div>
+
+      <div class="barLabel">Relay Hack</div>
+      <div class="bar"><div id="relayBar"></div></div>
+
+      <div id="objective"><strong>Objective</strong><p id="objectiveText">Loading...</p></div>
+      <div id="tutorialBox"><strong>Tutorial</strong><p id="tutorialText">Press Enter to start.</p></div>
+
+      <div id="controls">
+        <strong>Controls</strong>
+        <p>Move: WASD / arrows / left stick</p>
+        <p>Sneak: Shift / gamepad trigger</p>
+        <p>Use: E / Space / gamepad A</p>
+        <p>Menu: Esc / P</p>
+        <p>Save: F5 &nbsp; Load: F9</p>
+        <p>Settings: O &nbsp; Level Select: L &nbsp; Feedback: B &nbsp; Telemetry: X &nbsp; Feedback: Y &nbsp; Bundle: Z &nbsp; Diagnostics: D</p>
+      </div>
+
+      <div id="message" role="status"></div>
+      <div id="buildNotes"><strong>v6 upgrades</strong><p>Gameplay constants, tutorial system, release reports, stronger audits.</p></div>
+    </aside>
+  </main>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
